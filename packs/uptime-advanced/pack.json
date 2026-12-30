@@ -1,0 +1,42 @@
+{
+ "name": "Uptime Advanced",
+ "version": "1.0.0",
+  "datacenter": {"project": 1888220, "file": 10725529},
+ "neoforge": "21.1.268",
+ "summary": "The hardcore datacenter pack: Mekanism, Immersive Engineering, Modern Industrialization, Oritech and reactors feed racks that burn, corrupt and lose customers when you slip. Five nines or bust.",
+ "mods": [
+  "jei",
+  "jade",
+  "kubejs",
+  "rhino",
+  "ftb-quests-forge",
+  "ftb-xmod-compat",
+  "patchouli",
+  "mekanism",
+  "mekanism-generators",
+  "immersive-engineering",
+  "modern-industrialization",
+  "oritech",
+  "extreme-reactors",
+  "zerocore",
+  "xnet",
+  "cc-tweaked",
+  "advanced-peripherals",
+  "ad-astra",
+  "storage-drawers",
+  "sophisticated-backpacks",
+  "appleskin",
+  "mouse-tweaks",
+  "fusion-connected-textures",
+  "sodium",
+  "irisshaders"
+ ],
+ "client_only": [
+  "athena",
+  "fusion-connected-textures",
+  "irisshaders",
+  "mouse-tweaks",
+  "sodium"
+ ],
+ "author": "ZetrixPT"
+}
